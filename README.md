@@ -1,4 +1,4 @@
-# Object Detection Comparison
+# THA_Object Detection Comparison
 
 This project compares **YOLO26n** and **Faster R-CNN with a ResNet-50 FPN backbone** on the same ten Pexels photos. It follows the two-model structure of the course notebooks *Object Detection (YOLO)* and *Object Detection (Faster RCNN)* to record CPU time, detected labels, confidence scores, and bounding-box coordinates. It also measures brightness and edge density with grayscale image processing.
 
