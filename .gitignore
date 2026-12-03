@@ -1,0 +1,7 @@
+/images/
+/runs/
+*.pt
+*.pth
+.venv/
+.ipynb_checkpoints/
+__pycache__/

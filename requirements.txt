@@ -1,0 +1,5 @@
+torch==2.7.1
+torchvision==0.22.1
+ultralytics==8.4.225
+opencv-python==5.1.0.95
+jupyterlab>=4,<5
